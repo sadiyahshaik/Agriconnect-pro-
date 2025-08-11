@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmers' Empowerment Platform</title>
+  <link rel="icon" href="data:image/webp;base64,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" type="image/x-icon">
+ 
+  <style>
+    /* Import Google Fonts: Montserrat for headings and Roboto for body text */
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Roboto:wght@300;400;500&display=swap');
+  
+    /* Keyframe Animations */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+  
+    /* Reset & Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Roboto', Arial, sans-serif;
+      background-color: #121212;
+      color: #f4f4f4;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    
+    /* Headings: Use Montserrat for extra style */
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+    
+    /* Farmers' Empowerment Platform Section */
+    #platform {
+      background-color: #1e1e1e;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 40px;
+      animation: fadeInUp 1s ease;
+    }
+    
+    #platform h1 {
+      color: #00ff7f;
+      margin-bottom: 20px;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+    
+    #platform p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+    
+    .source {
+      font-size: 0.9em;
+      color: #aaa;
+    }
+    
+    /* Combined Team Section */
+    #team {
+      margin-bottom: 40px;
+      animation: fadeInUp 1s ease;
+    }
+    
+    #team h2 {
+      text-align: center;
+      color: #00bfff;
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+    }
+    
+    .team-members {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+    
+    .team-member {
+      background-color: #1e1e1e;
+      border: 1px solid #333;
+      border-radius: 8px;
+      text-align: center;
+      padding: 15px;
+      width: calc(33% - 20px);
+      margin: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeInUp 1s ease;
+    }
+    
+    .team-member:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0, 255, 127, 0.3);
+    }
+    
+    .profile-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 10px;
+      display: block;
+      border: 3px solid #00ff7f;
+      transition: transform 0.3s ease;
+    }
+    
+    .profile-img:hover {
+      animation: pulse 1s infinite;
+    }
+    
+    .team-member h3 {
+      margin-bottom: 5px;
+      color: #f4f4f4;
+    }
+    
+    .team-member p {
+      font-size: 0.9em;
+      color: #aaa;
+      margin-bottom: 5px;
+    }
+    
+    /* Role Description within Team Card */
+    .role-desc {
+      font-size: 0.85em;
+      color: #ccc;
+      margin-top: 10px;
+      text-align: justify;
+      padding: 0 5px;
+    }
+    
+    /* Contact Info for Team Members */
+    .contact-info {
+      margin-top: 12px;
+      font-size: 0.85em;
+      text-align: center;
+    }
+    
+    .contact-info a {
+      color: #00bfff;
+      text-decoration: none;
+      margin: 0 5px;
+      transition: color 0.3s ease;
+    }
+    
+    .contact-info a:hover {
+      text-decoration: underline;
+      color: #66d9ff;
+    }
+    
+    /* E-commerce Product Showcase Section */
+    #showcase {
+      margin-bottom: 40px;
+      animation: fadeInUp 1s ease;
+    }
+    
+    #showcase h2 {
+      text-align: center;
+      color: #ffc107;
+      margin-bottom: 20px;
+    }
+    
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+    
+    .product-card {
+      background-color: #1e1e1e;
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 15px;
+      width: calc(25% - 20px);
+      margin: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+      animation: fadeInUp 1s ease;
+    }
+    
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+    }
+    
+    .product-img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    
+    .product-card h3 {
+      margin-bottom: 10px;
+      color: #f4f4f4;
+    }
+    
+    .product-card p {
+      font-size: 0.9em;
+      color: #ccc;
+    }
+    
+    /* References Section */
+    #references {
+      background-color: #1e1e1e;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 40px;
+      animation: fadeInUp 1s ease;
+    }
+    
+    #references h2 {
+      text-align: center;
+      color: #00ff7f;
+      margin-bottom: 20px;
+    }
+    
+    #references ul {
+      list-style: none;
+    }
+    
+    #references li {
+      margin-bottom: 10px;
+    }
+    
+    #references a {
+      color: #00ff7f;
+      text-decoration: none;
+    }
+    
+    #references a:hover {
+      text-decoration: underline;
+    }
+    
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1e1e1e;
+      border-radius: 8px;
+      animation: fadeInUp 1s ease;
+    }
+    
+    footer p {
+      margin-bottom: 5px;
+      color: #ccc;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .team-members, .product-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .team-member, .product-card {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+    /* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(30, 30, 30, 0.9);
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar .logo {
+  font-size: 1.5em;
+  color: #00e676;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00e676;
+}
+  </style>
+ 
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🌾 Farmers Market</div>
+      <ul class="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="dashboard.html">Home</a></li>
+        <li><a href="account.html">My Account</a></li>
+        <li><a href="team.html">Contact</a></li>
+        <li><a href="#" id="logout">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="container">
+    <!-- Farmers' Empowerment Platform Section -->
+    <section id="platform">
+      <h1>Farmers' Empowerment Platform</h1>
+      <p>
+        Protecting Indian farmers from exploitation and suicide due to low MSP, our open-source platform connects farmers directly with buyers, ensuring fair prices and wider reach.
+        <span class="source">(Source: [1] "Farmers' Suicides in India" by The Hindu)</span>
+      </p>
+      <p>
+        Login via phone number and Aadhar verification, farmers can sell crops at optimal prices, preventing spoilage and middleman exploitation.
+        <span class="source">(Reference: [2] "Minimum Support Price" by Government of India)</span>
+      </p>
+      <p>
+        With a dark theme, animations, and styles, our platform prioritizes user experience and security.
+      </p>
+    </section>
+
+    <!-- Combined Meet Our Team & Roles Section -->
+    <section id="team">
+      <h2>Meet Our Team & Roles</h2>
+      <div class="team-members">
+        <div class="team-member">
+          <img src="aslam.jpg" alt="Md. Aslam" class="profile-img" />
+          <h3>Md. Aslam</h3>
+          <p>Role: Lead Developer</p>
+          <p>ID: 23HU1A0584</p>
+          <div class="role-desc">
+            <p>
+              Md. Aslam oversees both front-end and back-end development. He ensures the codebase is robust, coordinates technical tasks, and drives the overall development process for a smooth, reliable platform.
+            </p>
+          </div>
+          <div class="contact-info">
+            <p>
+              Email: <a href="aslam.iiit.nuzvid@gmail.com">aslam.iiit.nuzvid@gmail.com</a>
+              | LinkedIn: <a href="www.linkedin.com/in/mohammad-aslam-713017251
+
+              " target="_blank">View Profile</a>
+            </p>
+          </div>
+        </div>
+        <div class="team-member">
+          <img src="naveen.jpg" alt="P. Naveen Reddy" class="profile-img" />
+          <h3>P. Naveen Reddy</h3>
+          <p>Role: UI/UX Designer</p>
+          <p>ID: 23HU1A05A4</p>
+          <div class="role-desc">
+            <p>
+              P. Naveen Reddy crafts engaging and intuitive interfaces. He is responsible for the overall look and feel of the platform, ensuring that the dark theme, animations, and interactive elements enrich the user experience.
+            </p>
+          </div>
+          <div class="contact-info">
+            <p>
+              Email: <a href="naveenreddypolu@gmail.com">naveenreddypolu@gmail.com</a>
+              | LinkedIn: <a href="https://www.linkedin.com/in/naveenreddy-polu-0739b32a7/" target="_blank">View Profile</a>
+            </p>
+          </div>
+        </div>
+        <div class="team-member">
+          <img src="charam.jpg" alt="T. Charan" class="profile-img" />
+          <h3>T. Charan</h3>
+          <p>Role: Backend Developer</p>
+          <p>ID: 23HU1A05E4</p>
+          <div class="role-desc">
+            <p>
+              T. Charan manages the server-side operations, including database management and API integrations. His work ensures secure and efficient data processing behind the scenes.
+            </p>
+          </div>
+          <div class="contact-info">
+            <p>
+              Email: <a href="charanthota20@gmail.com">charanthota20@gmail.com</a>
+              | LinkedIn: <a href="https://www.linkedin.com/in/charan-thota-3198a731b/" target="_blank">View Profile</a>
+            </p>
+          </div>
+        </div>
+        
+        <div class="team-member">
+          <img src="shifa.jpg" alt="SK. Shifa Sadiyah" class="profile-img" />
+          <h3>SK. Shifa Sadiyah</h3>
+          <p>Role: Project Analyst</p>
+          <p>ID: 23HU1A05D0</p>
+          <div class="role-desc">
+            <p>
+              SK. Shifa Sadiyah is responsible for overseeing project planning and execution. She coordinates timelines, tracks progress, and ensures all milestones are met efficiently.
+            </p>
+          </div>
+          <div class="contact-info">
+            <p>
+              Email: <a href="shifasadiyahshaik10@gmail.com">shifasadiyahshaik10@gmail.com</a>
+              | LinkedIn: <a href="https://www.linkedin.com/in/shaik-shifa-sadiyah-b8b8b7344/" target="_blank">View Profile</a>
+            </p>
+          </div>
+        </div>
+        <div class="team-member">
+          <img src="sankar.jpg" alt="P. Siva Sankar" class="profile-img" />
+          <h3>P. Siva Sankar</h3>
+          <p>Role: Security Specialist</p>
+          <p>ID: 23HU1A05A7</p>
+          <div class="role-desc">
+            <p>
+              P. Siva Shankar focuses on platform security. He implements robust protocols and continuously monitors for vulnerabilities to keep user data and transactions safe.
+            </p>
+          </div>
+          <div class="contact-info">
+            <p>
+              Email: <a href="mailto:p.siva@example.com">p.siva@gmail.com</a>
+              | LinkedIn: <a href="https://www.linkedin.com/in/p-siva-sankar" target="_blank">View Profile</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E-commerce Product Showcase Section -->
+    <section id="showcase">
+      <h2>E-commerce Product Showcase</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="wheat.jpg" alt="Organic Wheat" class="product-img" />
+          <h3>Organic Wheat</h3>
+          <p>Fresh organically grown wheat directly from the farms.</p>
+        </div>
+        <div class="product-card">
+          <img src="veg.jpg" alt="Fresh Vegetables" class="product-img" />
+          <h3>Fresh Vegetables</h3>
+          <p>A wide variety of seasonal vegetables ensuring farm-fresh quality.</p>
+        </div>
+        <div class="product-card">
+          <img src="fruits.jpg" alt="Ripe Fruits" class="product-img" />
+          <h3>Ripe Fruits</h3>
+          <p>Quality fruits sourced directly from orchards.</p>
+        </div>
+        <div class="product-card">
+          <img src="download (1).jpg" alt="Grains & Pulses" class="product-img" />
+          <h3>Grains & Pulses</h3>
+          <p>Nutritious grains and pulses with the best farm standards.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- References Section -->
+    <section id="references">
+      <h2>References</h2>
+      <ul>
+        <li>[1] <a href="#" target="_blank">The Hindu - Farmers' Suicides in India</a></li>
+        <li>[2] <a href="#" target="_blank">Government of India - Minimum Support Price</a></li>
+      </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Farmers' Empowerment Platform. All Rights Reserved.</p>
+      <p>2nd Year, 2nd Semester, CSE B Section</p>
+    </footer>
+  </div>
+</body>
+</html>
